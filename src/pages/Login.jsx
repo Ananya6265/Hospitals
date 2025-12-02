@@ -18,13 +18,11 @@ export default function Login() {
     const result = await loginAPI(reqBody);
 
     if (result.status === 200) {
-      // Save token + role
       localStorage.setItem("token", result.data.token);
       localStorage.setItem("role", result.data.user.role);
 
       toast.success("Login Successful!");
 
-      // Redirect based on role
       if (result.data.user.role === "admin") {
         nav("/dashboard");
       } else {

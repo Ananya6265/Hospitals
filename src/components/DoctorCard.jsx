@@ -26,7 +26,7 @@ export default function DoctorCard({ doctor }) {
           </h5>
 
           <p className="text-primary fw-semibold mb-1">
-            {doctor?.specialty || "Specialty not available"}
+            {doctor?.specialization || "Specialty not available"}
           </p>
           
 

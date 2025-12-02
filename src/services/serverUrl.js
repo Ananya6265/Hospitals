@@ -1,2 +1,5 @@
-const SERVER_URL = "https://backend-h-5h7g.onrender.com";
+const SERVER_URL = "https://backend-hospital-lwpb.onrender.com";
 export default SERVER_URL;
+
+
+

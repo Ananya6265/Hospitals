@@ -27,9 +27,11 @@ export const addDoctorAPI = async (reqBody) => {
     "POST",
     `${SERVER_URL}/doctors/add`,
     reqBody,
+    true,
     getToken()
   );
 };
+
 
 export const getAllDoctorsAPI = async () => {
   return await commonAPI("GET", `${SERVER_URL}/doctors/all`);
@@ -44,16 +46,19 @@ export const deleteDoctorAPI = async (id) => {
     "DELETE",
     `${SERVER_URL}/doctors/${id}`,
     "",
+    true,
     getToken()
   );
 };
+
 
 export const bookAppointmentAPI = async (reqBody) => {
   return await commonAPI(
     "POST",
     `${SERVER_URL}/appointments/book`,
     reqBody,
-    getToken()
+    true,               
+    getToken()          
   );
 };
 
@@ -62,6 +67,7 @@ export const getMyAppointmentsAPI = async () => {
     "GET",
     `${SERVER_URL}/appointments/my`,
     "",
+    true,
     getToken()
   );
 };
@@ -71,6 +77,7 @@ export const cancelAppointmentAPI = async (id) => {
     "PUT",
     `${SERVER_URL}/appointments/cancel/${id}`,
     "",
+    true,
     getToken()
   );
 };

@@ -2,11 +2,10 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 export default function Doctor() {
-  // Dummy doctor data for UI-only design
   const doctor = {
     _id: "123",
     name: "Dr. John Mathew",
-    specialty: "Cardiologist",
+   specialization: "Cardiologist",
     bio: "Experienced cardiologist with 12+ years experience in heart treatments.",
     availableSlots: [
       {
@@ -23,11 +22,9 @@ export default function Doctor() {
   return (
     <div className="container mt-4">
 
-      {/* Doctor Info Card */}
       <div className="card shadow-sm p-4 mb-4 border-0 rounded-3 doctor-card">
         <div className="d-flex align-items-start gap-4">
           
-          {/* Avatar */}
           <div
             className="rounded-circle bg-primary text-white d-flex justify-content-center align-items-center flex-shrink-0"
             style={{ width: "80px", height: "80px", fontSize: "28px" }}
@@ -40,13 +37,12 @@ export default function Doctor() {
 
           <div>
             <h2 className="fw-bold text-primary">{doctor.name}</h2>
-            <h6 className="text-secondary">{doctor.specialty}</h6>
+            <h6 className="text-secondary">{doctor.specialization}</h6>
             <p className="mt-2">{doctor.bio}</p>
           </div>
         </div>
       </div>
 
-      {/* Slots Section */}
       <h4 className="fw-semibold mb-3">Available Slots</h4>
 
       <div>
@@ -76,7 +72,6 @@ export default function Doctor() {
         )}
       </div>
 
-      {/* Extra Styling */}
       <style>{`
         .doctor-card:hover {
           transform: translateY(-3px);

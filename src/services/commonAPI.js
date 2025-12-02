@@ -5,9 +5,8 @@ const commonAPI = async (httpMethod, url, reqBody, auth = false, extraHeaders = 
     "Content-Type": "application/json",
   };
 
-  // If API needs token
   if (auth) {
-    const token = sessionStorage.getItem("token");
+    const token = localStorage.getItem("token"); 
     if (token) {
       defaultHeaders["Authorization"] = `Bearer ${token}`;
     }
